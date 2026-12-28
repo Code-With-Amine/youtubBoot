@@ -1,0 +1,40 @@
+{
+  "number": 7,
+  "slug": "two-knocks",
+  "title": "Every night at nine, he knocked twice",
+  "logline": "Sami's one-word answer was Nine. Now he waits at the wall every evening for someone to knock back.",
+  "cliffhanger": "After five silent nights, the wall answers.",
+  "fps": 30,
+  "shots": [
+    {"dur": 3.2, "cam": "over_table", "light": "night", "caption": "The word he wrote was “Nine.”", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "neutral"], [1.4, "hopeful"]], "look": [[0, "down"], [1.4, "wall"]], "hold": "letter"}, "guest": {"wilt": 0, "bloom": 1}},
+    {"dur": 3.6, "cam": "wall", "light": "night", "caption": "So at nine, he knocked on the wall.", "table": [], "sami": {"at": "wall", "pose": "stand", "face": [[0, "hopeful"]], "look": [[0, "wall"]], "acts": [{"do": "knock", "t": 1.0, "d": 1.6, "n": 2}]}, "guest": {"wilt": 0, "bloom": 1}, "sfx": [{"t": 1.35, "do": "knock2"}]},
+    {"dur": 3.6, "cam": "wall", "light": "night", "caption": "Nothing.", "table": [], "sami": {"at": "wall", "pose": "stand", "face": [[0, "hopeful"], [1.6, "sad"]], "look": [[0, "wall"], [2.2, "down"]], "acts": [{"do": "sigh", "t": 1.8, "d": 1.7}]}, "guest": {"wilt": 0, "bloom": 1}},
+    {"dur": 3.4, "cam": "beside", "light": "late", "caption": "Maybe the word was wrong.", "table": [], "sami": {"at": "beside_guest", "pose": "stand", "face": [[0, "sad"]], "look": [[0, "guest"]], "acts": [{"do": "shrug", "t": 0.8, "d": 2.0}]}, "guest": {"wilt": 0, "bloom": 1}},
+    {"dur": 3.4, "cam": "wall", "light": "late", "caption": "Second night. Nothing.", "table": [], "sami": {"at": "wall", "pose": "stand", "face": [[0, "neutral"]], "look": [[0, "wall"]], "acts": [{"do": "knock", "t": 0.5, "d": 1.6, "n": 2}]}, "guest": {"wilt": 0, "bloom": 1}, "sfx": [{"t": 0.85, "do": "knock2"}]},
+    {"dur": 3.6, "cam": "window", "light": "late", "caption": "Third night. Rain.", "table": [], "props": {"cat": {"at": "sill"}}, "sfx": [{"t": 1.0, "do": "purr"}]},
+    {"dur": 3.6, "cam": "over_table", "light": "late", "caption": "Fourth night. He ate the soup cold.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "sad"]], "look": [[0, "table"], [2.2, "wall"]], "acts": [{"do": "sigh", "t": 0.8, "d": 2.4}]}, "guest": {"wilt": 0, "bloom": 1}, "steam": false},
+    {"dur": 4.2, "cam": "wall", "light": "dark", "caption": "Fifth night. He almost did not try.", "table": [], "sami": {"at": "wall", "pose": "stand", "face": [[0, "sad"], [1.4, "neutral"]], "look": [[0, "wall"]], "acts": [{"do": "knock", "t": 1.9, "d": 1.6, "n": 2}]}, "guest": {"wilt": 0, "bloom": 1}, "sfx": [{"t": 2.25, "do": "knock2"}]},
+    {"dur": 3.6, "cam": "two_shot", "light": "late", "caption": "He turned off the light.", "table": [], "sami": {"at": "chair", "pose": "asleep", "face": [[0, "asleep"]], "look": [[0, "guest"]]}, "guest": {"wilt": 0, "bloom": 1}, "light_to": {"to": "dark", "t": 1.0, "d": 0.4}, "props": {"cat": {"at": "rug"}}, "sfx": [{"t": 1.0, "do": "switch"}]},
+    {"dur": 3.8, "cam": "face", "light": "dark", "caption": "Knock. Knock.", "table": [], "sami": {"at": "chair", "pose": "sit", "face": [[0, "neutral"], [1.1, "surprised"], [2.6, "joy"]], "look": [[0, "camera"]]}, "guest": {"wilt": 0, "bloom": 1}, "caption_t": 0.8, "mood": "warm", "sfx": [{"t": 0.8, "do": "knock2"}]},
+    {"dur": 3.8, "cam": "wall", "light": "late", "caption": "And he knocked back.", "table": [], "sami": {"at": "wall", "pose": "stand", "face": [[0, "joy"]], "look": [[0, "wall"]], "acts": [{"do": "knock", "t": 0.5, "d": 1.6, "n": 2}]}, "guest": {"wilt": 0, "bloom": 1}, "mood": "warm", "fade_out": 0.3, "sfx": [{"t": 0.85, "do": "knock2"}, {"t": 2.4, "do": "sparkle"}]},
+    {"dur": 2.4, "title": "Episode 7", "sub": "Will they ever meet?"}
+  ],
+  "seo": {
+    "title": "Every night at 9, he knocked on the wall ✊ | Table for One Ep. 7",
+    "description": "Sami wrote one word to the neighbour he has never met: Nine. Now he waits at the wall every evening.\n\nTable for One is a 3D animated mini-series about Sami, a man who lives alone and keeps trying to be happy anyway.\n\nWould you knock back? Tell us in the comments.\n\n#Shorts #animation #3danimation",
+    "tags": [
+      "3d animation",
+      "animated short film",
+      "emotional animation",
+      "wholesome animation",
+      "animated series",
+      "living alone",
+      "loneliness",
+      "short film",
+      "table for one",
+      "neighbours",
+      "hope",
+      "emotional short"
+    ]
+  }
+}

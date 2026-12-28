@@ -1,0 +1,39 @@
+{
+  "number": 6,
+  "slug": "the-letter",
+  "title": "The letter was about his laugh",
+  "logline": "Sami is afraid to open the letter. When he does, it is about something he did not know anyone could hear.",
+  "cliffhanger": "He writes back a single word.",
+  "fps": 30,
+  "shots": [
+    {"dur": 3.8, "cam": "over_table", "light": "night", "caption": "He did not open it for three hours.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "sad"], [1.8, "neutral"]], "look": [[0, "down"]], "hold": "letter"}, "guest": {"wilt": 0, "bloom": 1}, "sfx": [{"t": 0.2, "do": "paper"}]},
+    {"dur": 3.8, "cam": "beside", "light": "night", "caption": "What if it was a complaint?", "table": [], "sami": {"at": "beside_guest", "pose": "stand", "face": [[0, "sad"]], "look": [[0, "guest"]], "acts": [{"do": "talk", "t": 0.3, "d": 3.2}]}, "guest": {"wilt": [0, 0.5, 1.2, 1.5], "bloom": 1}},
+    {"dur": 3.4, "cam": "table_close", "light": "night", "caption": "The cat told him to open it.", "table": [], "props": {"cat": {"at": "table", "stare": true}}, "sfx": [{"t": 0.8, "do": "purr"}]},
+    {"dur": 3.6, "cam": "over_table", "light": "night", "caption": "So he did.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "neutral"], [1.6, "surprised"]], "look": [[0, "cat"], [0.9, "down"]], "hold": "letter"}, "guest": {"wilt": 0, "bloom": 1}, "props": {"cat": {"at": "table_guest"}}, "sfx": [{"t": 0.8, "do": "paper"}]},
+    {"dur": 4.4, "cam": "wall", "light": "late", "caption": "“I can hear you through the wall.”", "table": [], "sami": {"at": "wall", "pose": "stand", "face": [[0, "surprised"], [2.0, "sad"]], "look": [[0, "wall"]]}, "guest": {"wilt": 0, "bloom": 1}, "sfx": [{"t": 0.6, "do": "ding"}]},
+    {"dur": 4.0, "cam": "face", "light": "late", "caption": "Oh no.", "table": ["glassA"], "sami": {"at": "chair", "pose": "sit", "face": [[0, "surprised"], [1.4, "sad"]], "look": [[0, "camera"], [1.4, "down"]], "acts": [{"do": "sigh", "t": 1.4, "d": 2.2}]}, "guest": {"wilt": 0, "bloom": 1}},
+    {"dur": 4.6, "cam": "over_table", "light": "night", "caption": "“I hear you laugh with your plant.”", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "sad"], [1.2, "surprised"]], "look": [[0, "down"], [2.6, "guest"]], "hold": "letter"}, "guest": {"wilt": 0, "bloom": 1}},
+    {"dur": 4.6, "cam": "over_table", "light": "night", "caption": "“Please never stop. It helps.”", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "surprised"], [1.6, "hopeful"], [3.0, "happy"]], "look": [[0, "down"], [2.8, "camera"]], "hold": "letter"}, "guest": {"wilt": 0, "bloom": 1}, "mood": "warm", "sfx": [{"t": 1.8, "do": "sparkle"}]},
+    {"dur": 3.8, "cam": "beside", "light": "night", "caption": "Someone else was alone too.", "table": [], "sami": {"at": "beside_guest", "pose": "stand", "face": [[0, "joy"]], "look": [[0, "guest"]], "acts": [{"do": "laugh", "t": 0.6, "d": 2.8}]}, "guest": {"wilt": [0.5, 0, 0.2, 1.2], "bloom": 1}, "mood": "warm"},
+    {"dur": 4.0, "cam": "door", "light": "late", "caption": "He wrote back. Just one word.", "table": [], "props": {"letter": {"at": "door"}}, "fade_out": 0.4, "sfx": [{"t": 0.9, "do": "paper"}]},
+    {"dur": 2.4, "title": "Episode 6", "sub": "What was the word?"}
+  ],
+  "seo": {
+    "title": "“I can hear you through the wall” 💌 | Table for One Ep. 6",
+    "description": "Someone slid a letter under Sami's door. He is sure it is a complaint. It is about his laugh.\n\nTable for One is a 3D animated mini-series about Sami, a man who lives alone and keeps trying to be happy anyway.\n\nWhat one word would you write back?\n\n#Shorts #animation #3danimation",
+    "tags": [
+      "3d animation",
+      "animated short film",
+      "emotional animation",
+      "wholesome animation",
+      "animated series",
+      "living alone",
+      "loneliness",
+      "short film",
+      "table for one",
+      "neighbours",
+      "kindness",
+      "letter animation"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "number": 4,
+  "slug": "the-owner",
+  "title": "The cat was never lost",
+  "logline": "The voice on the phone explains why the cat came to Sami's door.",
+  "cliffhanger": "The caller asks Sami one more question: when is your birthday?",
+  "fps": 30,
+  "shots": [
+    {"dur": 3.8, "cam": "over_table", "light": "dark", "caption": "“Do you have my cat?”", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "surprised"]], "look": [[0, "camera"]], "hold": "phone"}, "guest": {"wilt": 0, "bloom": 1}, "props": {"phone": {"at": "table"}}, "sfx": [{"t": 0.1, "do": "ding"}]},
+    {"dur": 3.8, "cam": "over_table", "light": "late", "caption": "It was the old lady upstairs.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "surprised"], [1.5, "hopeful"]], "look": [[0, "up"], [2.0, "phone"]], "acts": [{"do": "nod", "t": 2.0, "d": 1.6}], "hold": "phone"}, "guest": {"wilt": 0, "bloom": 1}, "props": {"phone": {"at": "table"}}},
+    {"dur": 4.0, "cam": "window", "light": "late", "caption": "“Is he sitting by your window?”", "table": [], "props": {"cat": {"at": "sill"}}, "sfx": [{"t": 1.4, "do": "purr"}]},
+    {"dur": 3.8, "cam": "over_table", "light": "late", "caption": "He was.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "neutral"], [1.4, "surprised"]], "look": [[0, "camera"], [0.8, "cat"]], "hold": "phone"}, "guest": {"wilt": 0, "bloom": 1}, "props": {"phone": {"at": "table"}, "cat": {"at": "sill"}}},
+    {"dur": 4.4, "cam": "window", "light": "late", "caption": "“He only visits people who need him.”", "table": [], "props": {"cat": {"at": "sill", "stare": true}}, "mood": "warm", "sfx": [{"t": 1.8, "do": "sparkle"}]},
+    {"dur": 4.6, "cam": "face", "light": "late", "caption": "Sami said nothing for a while.", "table": ["glassA"], "sami": {"at": "chair", "pose": "sit", "face": [[0, "sad"], [2.8, "hopeful"]], "look": [[0, "down"], [2.6, "camera"]], "acts": [{"do": "sigh", "t": 0.5, "d": 2.0}]}, "guest": {"wilt": 0, "bloom": 1}},
+    {"dur": 4.0, "cam": "two_shot", "light": "night", "caption": "“Keep him on weekends,” she said.", "table": [], "sami": {"at": "chair", "pose": "sit", "face": [[0, "joy"]], "look": [[0, "cat"]], "acts": [{"do": "clap", "t": 0.6, "d": 2.2}]}, "guest": {"wilt": 0, "bloom": 1}, "props": {"cat": {"at": "table", "enter": 0.5}}, "mood": "warm", "sfx": [{"t": 0.9, "do": "thud"}]},
+    {"dur": 4.2, "cam": "over_table", "light": "night", "caption": "Then she asked him one more thing.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "happy"], [2.2, "surprised"]], "look": [[0, "cat"], [2.0, "camera"]], "hold": "phone"}, "guest": {"wilt": 0, "bloom": 1}, "props": {"phone": {"at": "table"}, "cat": {"at": "table_guest"}}},
+    {"dur": 3.4, "cam": "face", "light": "night", "caption": "“When is your birthday?”", "table": [], "sami": {"at": "chair", "pose": "sit", "face": [[0, "surprised"], [1.4, "sad"]], "look": [[0, "camera"], [1.6, "down"]]}, "guest": {"wilt": 0, "bloom": 1}, "fade_out": 0.4, "sfx": [{"t": 0.6, "do": "ding"}]},
+    {"dur": 2.4, "title": "Episode 4", "sub": "When was it last celebrated?"}
+  ],
+  "seo": {
+    "title": "“He only visits people who need him” 🐈 | Table for One Ep. 4",
+    "description": "The cat at Sami's window was never lost. The old lady upstairs explains why it chose his door.\n\nTable for One is a 3D animated mini-series about Sami, a man who lives alone and keeps trying to be happy anyway.\n\nHas an animal ever chosen you? Tell us the story.\n\n#Shorts #animation #3danimation",
+    "tags": [
+      "3d animation",
+      "animated short film",
+      "emotional animation",
+      "wholesome animation",
+      "animated series",
+      "living alone",
+      "loneliness",
+      "short film",
+      "table for one",
+      "cat animation",
+      "cat chooses you",
+      "neighbours"
+    ]
+  }
+}

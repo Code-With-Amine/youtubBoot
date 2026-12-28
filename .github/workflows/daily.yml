@@ -1,0 +1,64 @@
+name: Daily episode
+on:
+  schedule:
+    - cron: "17 17 * * *" # every day at 17:17 UTC
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Preview only: episode number to render without uploading (leave empty for the normal daily job)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: daily-episode
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+      EPISODE: ${{ inputs.episode }}
+    steps:
+      - name: The daily timer waits until YouTube is connected
+        id: gate
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ -z "$YT_REFRESH_TOKEN" ]; then
+            echo "::notice::YouTube is not connected yet. See the README."
+          else
+            echo "go=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.go
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.go
+        with: { node-version: "22" }
+      - name: Install
+        if: steps.gate.outputs.go
+        run: |
+          npm ci
+          pip install -r requirements.txt
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          python -m unittest discover -s tests
+      - name: Make the episode
+        if: steps.gate.outputs.go
+        run: |
+          if [ -n "$EPISODE" ]; then python -m bot make "$EPISODE"; else python -m bot daily; fi
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.gate.outputs.go
+        with: { name: episode, path: "out/*-*.mp4", if-no-files-found: ignore, retention-days: 5 }
+      - name: Save the publishing log
+        if: always() && steps.gate.outputs.go
+        run: |
+          git config user.name "youtub-boot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet && exit 0
+          git commit -m "Publishing log"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

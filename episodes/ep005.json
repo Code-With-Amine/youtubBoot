@@ -1,0 +1,38 @@
+{
+  "number": 5,
+  "slug": "the-candle",
+  "title": "He told nobody it was his birthday",
+  "logline": "Sami celebrates his birthday alone with one small cake, and makes a wish out loud.",
+  "cliffhanger": "Something slides under his door the moment the candle goes out.",
+  "fps": 30,
+  "shots": [
+    {"dur": 4.0, "cam": "table_close", "light": "dark", "caption": "He told nobody it was his birthday.", "table": [], "props": {"cake": {"at": "table"}}, "sfx": [{"t": 0.2, "do": "ding"}]},
+    {"dur": 3.8, "cam": "over_table", "light": "dark", "caption": "He bought the smallest cake in the shop.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "neutral"], [1.6, "hopeful"]], "look": [[0, "cake"], [2.2, "camera"]], "acts": [{"do": "shrug", "t": 2.0, "d": 1.5}]}, "guest": {"wilt": 0, "bloom": 1}, "props": {"cake": {"at": "table"}}},
+    {"dur": 3.8, "cam": "beside", "light": "late", "caption": "The plant wore its best bow tie.", "table": [], "sami": {"at": "beside_guest", "pose": "stand", "face": [[0, "happy"]], "look": [[0, "guest"]], "acts": [{"do": "clap", "t": 0.8, "d": 2.2}]}, "guest": {"wilt": 0, "bloom": 1, "shiver": 1.0}},
+    {"dur": 4.0, "cam": "over_table", "light": "dark", "caption": "He sang very quietly.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "happy"]], "look": [[0, "cake"], [1.4, "guest"], [2.8, "cake"]], "acts": [{"do": "talk", "t": 0.2, "d": 3.5}]}, "guest": {"wilt": 0, "bloom": 1}, "props": {"cake": {"at": "table"}}, "mood": "warm"},
+    {"dur": 4.0, "cam": "over_table", "light": "dark", "caption": "So the walls would not hear.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "happy"], [1.2, "sad"]], "look": [[0, "cake"], [1.2, "wall"]]}, "guest": {"wilt": 0, "bloom": 1}, "props": {"cake": {"at": "table"}}},
+    {"dur": 4.4, "cam": "over_table", "light": "dark", "caption": "“I wish someone knew.”", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "asleep"], [1.8, "hopeful"]], "look": [[0, "cake"]], "acts": [{"do": "blow", "t": 2.2, "d": 1.6}]}, "guest": {"wilt": 0, "bloom": 1}, "props": {"cake": {"at": "table", "lit": [1, 0, 2.7, 0.25]}}, "sfx": [{"t": 2.3, "do": "blow"}]},
+    {"dur": 3.0, "cam": "table_close", "light": "dark", "table": [], "props": {"cake": {"at": "table", "lit": [1, 0, -1, 0.25]}}},
+    {"dur": 4.2, "cam": "door", "light": "dark", "caption": "And right then…", "table": [], "visitor": {"t": 0.2}, "props": {"letter": {"at": "door", "slide": 2.0}}, "sfx": [{"t": 2.0, "do": "paper"}]},
+    {"dur": 3.6, "cam": "face", "light": "dark", "caption": "Someone knew.", "table": [], "sami": {"at": "chair", "pose": "sit", "face": [[0, "surprised"], [1.8, "hopeful"]], "look": [[0, "door"], [1.4, "camera"]]}, "guest": {"wilt": 0, "bloom": 1}, "fade_out": 0.3, "sfx": [{"t": 0.5, "do": "sparkle"}]},
+    {"dur": 2.4, "title": "Episode 5", "sub": "What does the letter say?"}
+  ],
+  "seo": {
+    "title": "He told nobody it was his birthday 🎂 | Table for One Ep. 5",
+    "description": "Sami turns a year older with the smallest cake in the shop, one plant and one wish. Then something slides under his door.\n\nTable for One is a 3D animated mini-series about Sami, a man who lives alone and keeps trying to be happy anyway.\n\nIf you had a birthday alone this year: happy birthday from Sami. Leave a 🎂.\n\n#Shorts #animation #3danimation",
+    "tags": [
+      "3d animation",
+      "animated short film",
+      "emotional animation",
+      "wholesome animation",
+      "animated series",
+      "living alone",
+      "loneliness",
+      "short film",
+      "table for one",
+      "birthday alone",
+      "birthday animation",
+      "sad birthday"
+    ]
+  }
+}

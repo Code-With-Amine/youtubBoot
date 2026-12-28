@@ -1,0 +1,38 @@
+{
+  "number": 3,
+  "slug": "the-call",
+  "title": "He practised saying hello",
+  "logline": "Sami has to call the number on the cat's collar, but he has forgotten how to talk to people.",
+  "cliffhanger": "At midnight, the phone rings back.",
+  "fps": 30,
+  "shots": [
+    {"dur": 4.0, "cam": "over_table", "light": "night", "caption": "He practised saying hello. Eleven times.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "happy"], [2.2, "neutral"]], "look": [[0, "camera"]], "acts": [{"do": "wave", "t": 0.3, "d": 1.5}, {"do": "talk", "t": 1.9, "d": 1.9}]}, "guest": {"wilt": 0, "bloom": 1}, "props": {"phone": {"at": "table"}}, "sfx": [{"t": 0.2, "do": "ding"}]},
+    {"dur": 3.8, "cam": "beside", "light": "night", "caption": "The plant said he was ready.", "table": [], "sami": {"at": "beside_guest", "pose": "stand", "face": [[0, "hopeful"]], "look": [[0, "guest"]], "acts": [{"do": "nod", "t": 1.4, "d": 2.0}]}, "guest": {"wilt": 0, "bloom": 1, "shiver": 0.6}},
+    {"dur": 3.6, "cam": "table_close", "light": "night", "caption": "The cat was not so sure.", "table": [], "props": {"cat": {"at": "table", "stare": true}}, "sfx": [{"t": 0.7, "do": "purr"}]},
+    {"dur": 4.4, "cam": "over_table", "light": "night", "caption": "He called the number.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "hopeful"], [2.8, "surprised"]], "look": [[0, "phone"], [1.4, "camera"]], "hold": "phone"}, "guest": {"wilt": 0, "bloom": 1}, "props": {"phone": {"at": "table"}}, "sfx": [{"t": 1.0, "do": "ring"}, {"t": 2.8, "do": "ring"}]},
+    {"dur": 3.6, "cam": "over_table", "light": "late", "caption": "Nobody answered.", "table": [], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "neutral"], [0.9, "sad"]], "look": [[0, "camera"], [1.0, "down"]], "acts": [{"do": "sigh", "t": 1.2, "d": 2.0}], "hold": "phone"}, "guest": {"wilt": 0, "bloom": 1}, "props": {"phone": {"at": "table"}}},
+    {"dur": 4.0, "cam": "two_shot", "light": "late", "caption": "And he was a little bit glad.", "table": [], "sami": {"at": "chair", "pose": "sit", "face": [[0, "neutral"], [1.2, "happy"]], "look": [[0, "cat"]]}, "guest": {"wilt": 0, "bloom": 1}, "props": {"cat": {"at": "table"}}, "mood": "warm", "sfx": [{"t": 1.6, "do": "purr"}]},
+    {"dur": 4.2, "cam": "two_shot", "light": "late", "caption": "For one more night, it was his cat.", "table": [], "sami": {"at": "chair", "pose": "asleep", "face": [[0, "asleep"]], "look": [[0, "cat"]]}, "guest": {"wilt": 0, "bloom": 1}, "light_to": {"to": "dark", "t": 1.4, "d": 0.5}, "props": {"cat": {"at": "rug"}}, "sfx": [{"t": 1.4, "do": "switch"}]},
+    {"dur": 4.0, "cam": "table_close", "light": "dark", "caption": "Then, at midnight…", "table": [], "props": {"phone": {"at": "table", "ring": 1.2}}, "sfx": [{"t": 1.2, "do": "ring"}, {"t": 3.0, "do": "ring"}]},
+    {"dur": 3.2, "cam": "face", "light": "dark", "caption": "It rang back.", "table": [], "sami": {"at": "chair", "pose": "sit", "face": [[0, "surprised"]], "look": [[0, "camera"]]}, "guest": {"wilt": 0, "bloom": 1}, "sfx": [{"t": 0.4, "do": "ring"}, {"t": 2.2, "do": "ring"}]},
+    {"dur": 2.4, "title": "Episode 3", "sub": "Who is calling at midnight?"}
+  ],
+  "seo": {
+    "title": "He practised saying hello 11 times ☎️ | Table for One Ep. 3",
+    "description": "Sami found a cat with a phone number on its collar. Now he has to make a phone call, and he has forgotten how to talk to people.\n\nTable for One is a 3D animated mini-series about Sami, a man who lives alone and keeps trying to be happy anyway.\n\nDo you also rehearse phone calls? Be honest in the comments.\n\n#Shorts #animation #3danimation",
+    "tags": [
+      "3d animation",
+      "animated short film",
+      "emotional animation",
+      "wholesome animation",
+      "animated series",
+      "living alone",
+      "loneliness",
+      "short film",
+      "table for one",
+      "social anxiety",
+      "cat animation",
+      "phone call"
+    ]
+  }
+}

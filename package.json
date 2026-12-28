@@ -1,0 +1,1 @@
+{"name":"youtub-boot","private":true,"version":"0.1.0","description":"3D renderer dependencies","dependencies":{"three":"^0.170.0"}}

@@ -1,0 +1,39 @@
+{
+  "number": 1,
+  "slug": "the-guest",
+  "title": "He always sets the table for two",
+  "logline": "Sami eats alone every night, so he invites the only living thing he owns: a dying plant. By morning, the guest has answered.",
+  "cliffhanger": "Someone knocks at the door of a man nobody visits.",
+  "fps": 30,
+  "music": "melancholy_to_hope",
+  "shots": [
+    {"dur": 4.4, "cam": "wide", "light": "night", "caption": "Every night, he sets the table for two.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "hopeful"], [2.6, "happy"]], "look": [[0, "table"], [2.6, "guest"]], "acts": [{"do": "place", "t": 0.1, "d": 2.6}]}, "sfx": [{"t": 1.45, "do": "clink"}]},
+    {"dur": 4.6, "cam": "over_guest", "light": "night", "caption": "Nobody ever comes.", "sami": {"at": "chair", "pose": "sit", "face": [[0, "neutral"], [1.0, "sad"]], "look": [[0, "guest"], [2.6, "down"]], "acts": [{"do": "sigh", "t": 2.2, "d": 2.0}]}},
+    {"dur": 3.4, "cam": "face", "light": "night", "caption": "Until tonight.", "sami": {"at": "chair", "pose": "sit", "face": [[0, "sad"], [1.0, "surprised"], [1.8, "hopeful"]], "look": [[0, "down"], [1.0, "up"]]}, "sfx": [{"t": 1.0, "do": "ding"}]},
+    {"dur": 4.4, "cam": "two_shot", "light": "night", "caption": "He invited a guest.", "caption_t": 0.9, "guest": {"wilt": 1, "enter": 0.5}, "sami": {"at": "chair", "pose": "sit", "face": [[0, "hopeful"], [0.9, "joy"], [3.0, "happy"]], "look": [[0, "guest"]], "acts": [{"do": "clap", "t": 1.2, "d": 1.8}]}, "sfx": [{"t": 0.88, "do": "thud"}]},
+    {"dur": 3.8, "cam": "over_guest", "light": "night", "caption": "He told it about his day.", "guest": {"wilt": 1}, "sami": {"at": "chair", "pose": "sit", "face": [[0, "happy"]], "look": [[0, "guest"], [1.6, "up"], [2.6, "guest"]], "acts": [{"do": "talk", "t": 0.1, "d": 3.6}]}},
+    {"dur": 3.4, "cam": "two_shot", "light": "night", "caption": "It was a very good listener.", "guest": {"wilt": 1}, "sami": {"at": "chair", "pose": "sit", "face": [[0, "joy"]], "look": [[0, "guest"]], "acts": [{"do": "laugh", "t": 0.2, "d": 3.0}]}},
+    {"dur": 4.8, "cam": "beside", "light": "late", "caption": "But it looked lonely too.", "guest": {"wilt": 1, "shiver": 2.4}, "steam": false, "sami": {"at": "beside_guest", "pose": "stand", "hold": "glass", "face": [[0, "sad"], [2.6, "hopeful"]], "look": [[0, "guest"]], "acts": [{"do": "pour", "t": 0.5, "d": 3.8}]}, "table": ["bowlA", "bowlB", "glassA"], "sfx": [{"t": 1.4, "do": "pour", "d": 2.1}]},
+    {"dur": 3.6, "cam": "wide", "light": "late", "light_to": {"to": "dark", "t": 0.6, "d": 0.5}, "caption": "“Good night, my friend.”", "steam": false, "fade_out": 0.6, "guest": {"wilt": 0.92}, "sami": {"at": "chair", "pose": "asleep", "face": [[0, "asleep"]], "look": [[0, "guest"]]}, "sfx": [{"t": 0.6, "do": "switch"}]},
+    {"dur": 4.6, "cam": "guest_close", "light": "morning", "caption": "And in the morning…", "steam": false, "fade_in": 0.6, "guest": {"wilt": [0.9, 0, 0.6, 1.9], "bloom": [0, 1, 2.0, 1.5]}, "sfx": [{"t": 2.0, "do": "sparkle"}]},
+    {"dur": 4.6, "cam": "face", "light": "morning", "caption": "Someone had been listening.", "caption_t": 1.2, "steam": false, "guest": {"wilt": 0, "bloom": 1}, "sami": {"at": "chair", "pose": "sit", "face": [[0, "neutral"], [0.7, "surprised"], [2.0, "joy"]], "look": [[0, "down"], [0.6, "guest"]]}},
+    {"dur": 4.2, "cam": "door", "light": "morning", "caption": "Then… someone knocked.", "caption_t": 1.7, "steam": false, "visitor": {"t": 0.2, "knock": 1.1}, "fade_out": 0.3, "guest": {"wilt": 0, "bloom": 1}, "sfx": [{"t": 1.1, "do": "knock"}]},
+    {"dur": 2.4, "title": "Episode 1", "sub": "Who is at the door?"}
+  ],
+  "seo": {
+    "title": "He always sets the table for two… 🌱 | Table for One Ep. 1",
+    "description": "Sami eats dinner alone every night. Tonight he finally invites a guest: a dying little plant. By morning, someone has answered.\n\nTable for One is a 3D animated mini-series about a man who lives alone and keeps trying to be happy anyway. New episodes follow Sami, his plant and whoever just knocked at the door.\n\nWho do you think is at the door? Tell us in the comments.\n\n#Shorts #animation #3danimation",
+    "tags": [
+      "3d animation",
+      "animated short film",
+      "emotional animation",
+      "sad animation",
+      "loneliness",
+      "living alone",
+      "wholesome animation",
+      "short film",
+      "animated series",
+      "table for one"
+    ]
+  }
+}

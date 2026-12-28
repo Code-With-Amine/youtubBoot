@@ -1,0 +1,39 @@
+{
+  "number": 8,
+  "slug": "a-real-guest",
+  "title": "Tonight he set the table for two. Again.",
+  "logline": "Sami invites his neighbour to dinner, and the chair stays empty for a very long time.",
+  "cliffhanger": "The door opens, and someone is standing there with a small plant.",
+  "fps": 30,
+  "shots": [
+    {"dur": 4.2, "cam": "wide", "light": "night", "caption": "Tonight, he set the table for two. Again.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "hopeful"], [2.8, "happy"]], "look": [[0, "table"], [2.8, "camera"]], "acts": [{"do": "place", "t": 0.1, "d": 2.6}]}, "sfx": [{"t": 1.45, "do": "clink"}]},
+    {"dur": 3.8, "cam": "over_guest", "light": "night", "caption": "But this time, he had asked a person.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "chair", "pose": "sit", "face": [[0, "happy"], [2.0, "neutral"]], "look": [[0, "guest"], [2.0, "door"]]}},
+    {"dur": 3.6, "cam": "window", "light": "night", "caption": "The cat watched the street.", "table": [], "props": {"cat": {"at": "sill"}}},
+    {"dur": 3.6, "cam": "over_guest", "light": "night", "caption": "Seven o'clock.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "chair", "pose": "sit", "face": [[0, "hopeful"]], "look": [[0, "guest"]], "acts": [{"do": "nod", "t": 0.8, "d": 1.8}]}, "sfx": [{"t": 0.3, "do": "ding"}]},
+    {"dur": 3.6, "cam": "over_guest", "light": "late", "caption": "Eight o'clock.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "chair", "pose": "sit", "face": [[0, "neutral"]], "look": [[0, "door"], [1.8, "guest"]]}, "steam": false, "sfx": [{"t": 0.3, "do": "ding"}]},
+    {"dur": 4.2, "cam": "over_guest", "light": "late", "caption": "Nine.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "chair", "pose": "sit", "face": [[0, "sad"]], "look": [[0, "guest"], [1.8, "down"]], "acts": [{"do": "sigh", "t": 1.6, "d": 2.2}]}, "steam": false, "sfx": [{"t": 0.3, "do": "ding"}]},
+    {"dur": 3.8, "cam": "wide", "light": "late", "caption": "He reached for the second bowl.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "behind_table", "pose": "stand", "face": [[0, "sad"]], "look": [[0, "table"]]}, "steam": false},
+    {"dur": 3.8, "cam": "door", "light": "late", "table": [], "visitor": {"t": 0.3, "knock": 1.4}, "sfx": [{"t": 1.4, "do": "knock"}]},
+    {"dur": 3.6, "cam": "door_wide", "light": "late", "caption": "This time, he did not count to ten.", "table": ["bowlA", "bowlB", "glassA", "glassB"], "sami": {"at": "door", "pose": "stand", "face": [[0, "joy"]], "look": [[0, "door"]]}, "door": {"open": [0, 1, 1.4, 0.9]}, "steam": false, "mood": "warm", "sfx": [{"t": 1.4, "do": "creak"}]},
+    {"dur": 4.4, "cam": "door", "light": "late", "caption": "“Sorry I'm late. I brought a friend.”", "table": [], "door": {"open": 1, "someone": true}, "mood": "warm", "fade_out": 0.5, "sfx": [{"t": 0.8, "do": "sparkle"}]},
+    {"dur": 2.4, "title": "Episode 8", "sub": "Who is she?"}
+  ],
+  "seo": {
+    "title": "He set the table for two. Again. 🍲 | Table for One Ep. 8",
+    "description": "In Episode 1, nobody ever came. Tonight Sami has invited a real person, and the chair is still empty.\n\nTable for One is a 3D animated mini-series about Sami, a man who lives alone and keeps trying to be happy anyway.\n\nWhat happens at dinner? Write the next scene in the comments.\n\n#Shorts #animation #3danimation",
+    "tags": [
+      "3d animation",
+      "animated short film",
+      "emotional animation",
+      "wholesome animation",
+      "animated series",
+      "living alone",
+      "loneliness",
+      "short film",
+      "table for one",
+      "hope",
+      "dinner for two",
+      "neighbours"
+    ]
+  }
+}
